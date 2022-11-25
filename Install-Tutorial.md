@@ -6,19 +6,19 @@ This application has the following prerequisites:
 
 You will need to use the [Discord Applications](https://discordapp.com/developers/applications/) page to create an application, which gives you a client ID to use during setup. Click "New Application" in the upper right and give it a name.
 
-![Creating App](assets/steps/step-one.png)
+![step-one](https://user-images.githubusercontent.com/266545/204059655-f9e9208e-1efe-4c55-93e0-a0b622aed069.png)
 
 Then, click on the newly created application in the app list.
 
-![Selecting Application](assets/steps/step-two.png)
+![step-two](https://user-images.githubusercontent.com/266545/204059659-e6216ade-2068-4631-99de-a84a6f8db204.png)
 
 Then, find the "Client ID" number below the app name and save it for later.
 
-![Copying Client ID](assets/steps/step-three.png)
+![step-three](https://user-images.githubusercontent.com/266545/204059666-0f73b4a3-f7b1-47bc-bb79-5373b6c46845.png)
 
 Click on the Bot link in the left-hand navbar and create a bot user for your application. Reveal the "Bot Token" and save this for later as well.
 
-![Copying Bot Token](assets/steps/step-four.png)
+![step-four](https://user-images.githubusercontent.com/266545/204059673-18094b0c-6f30-40bb-9945-844956d5689d.png)
 
 First, run the following in the source directory
 
